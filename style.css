@@ -1,0 +1,113 @@
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#1b4332;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+height:500px;
+background:url("https://images.unsplash.com/photo-1501117716987-c8e1ecb210b3") center/cover;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+text-shadow:2px 2px 5px black;
+}
+
+.hero button{
+padding:12px 25px;
+font-size:18px;
+background:#fca311;
+border:none;
+cursor:pointer;
+}
+
+section{
+padding:40px;
+text-align:center;
+}
+
+.room-container{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.room{
+background:white;
+padding:15px;
+border-radius:10px;
+width:250px;
+box-shadow:0 0 10px gray;
+}
+
+.room img{
+width:100%;
+border-radius:10px;
+}
+
+.facility{
+margin:30px;
+}
+
+.facility img{
+width:300px;
+border-radius:10px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+}
+
+.qr{
+margin-top:10px;
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:10px;
+width:250px;
+margin:auto;
+}
+
+input{
+padding:10px;
+}
+
+button{
+padding:10px;
+background:#2d6a4f;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+footer{
+background:#081c15;
+color:white;
+padding:20px;
+}
